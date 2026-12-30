@@ -1,4 +1,3 @@
-# Ai-2
 # AI Support Ticket Triage Agent
 
 ## Project Overview
