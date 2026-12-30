@@ -1,0 +1,86 @@
+[
+    {
+        "id": 1,
+        "subject": "Refund not received",
+        "body": "I returned my product but refund is not received.",
+        "customer_email": "user1@gmail.com",
+        "order_id": "ORD101"
+    },
+    {
+        "id": 2,
+        "subject": "Order delivery delayed",
+        "body": "My order has not arrived yet.",
+        "customer_email": "user2@gmail.com",
+        "order_id": "ORD102"
+    },
+    {
+        "id": 3,
+        "subject": "Payment deducted twice",
+        "body": "Money was deducted two times for one order.",
+        "customer_email": "user3@gmail.com",
+        "order_id": "ORD103"
+    },
+    {
+        "id": 4,
+        "subject": "Application crashing",
+        "body": "The mobile application crashes whenever I open it.",
+        "customer_email": "user4@gmail.com",
+        "order_id": ""
+    },
+    {
+        "id": 5,
+        "subject": "Wrong product received",
+        "body": "I received a different product from what I ordered.",
+        "customer_email": "user5@gmail.com",
+        "order_id": "ORD105"
+    },
+    {
+        "id": 6,
+        "subject": "Refund status",
+        "body": "Please check whether my order is eligible for a refund.",
+        "customer_email": "user6@gmail.com",
+        "order_id": "ORD106"
+    },
+    {
+        "id": 7,
+        "subject": "Website login problem",
+        "body": "I cannot log in because the website shows an error.",
+        "customer_email": "user7@gmail.com",
+        "order_id": ""
+    },
+    {
+        "id": 8,
+        "subject": "Damaged package",
+        "body": "My package arrived damaged. I need help.",
+        "customer_email": "user8@gmail.com",
+        "order_id": "ORD108"
+    },
+    {
+        "id": 9,
+        "subject": "Incorrect billing",
+        "body": "The invoice shows an incorrect amount.",
+        "customer_email": "user9@gmail.com",
+        "order_id": "ORD109"
+    },
+    {
+        "id": 10,
+        "subject": "Delivery address change",
+        "body": "I want to change my delivery address.",
+        "customer_email": "user10@gmail.com",
+        "order_id": "ORD110"
+    },
+    {
+        "id": 11,
+        "subject": "Feature not working",
+        "body": "The search feature is not working properly.",
+        "customer_email": "user11@gmail.com",
+        "order_id": ""
+    },
+    {
+        "id": 12,
+        "subject": "General enquiry",
+        "body": "I want to know more about your customer support services.",
+        "customer_email": "user12@gmail.com",
+        "order_id": ""
+    }
+]
